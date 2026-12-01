@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="93204cc6-211e-40ed-86cb-f90edec66961" name="Changes" comment="feat: init project">
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/3bbe7986-d2bc-4aa3-89de-1c0782997a34.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/3bbe7986-d2bc-4aa3-89de-1c0782997a34/storage_v2/_src_/schema/information_schema.FNRwLQ.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/3bbe7986-d2bc-4aa3-89de-1c0782997a34/storage_v2/_src_/schema/mysql.osA4Bg.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/3bbe7986-d2bc-4aa3-89de-1c0782997a34/storage_v2/_src_/schema/performance_schema.kIw0nw.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/3bbe7986-d2bc-4aa3-89de-1c0782997a34/storage_v2/_src_/schema/sys.zb4BAA.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-10-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-11-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-12-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-13-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-14-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-15-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-16-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-17-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-18-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-19-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-2-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-26-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-27-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-28-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-29-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-3-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-4-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-5-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-6-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-7-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-9-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/3-3-group_buy_market.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-app/data/log/log_error.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-app/data/log/log_info.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-app/src/main/resources/mybatis/mapper/group_buy_activity_mapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-app/src/main/resources/mybatis/mapper/group_buy_discount_mapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-app/src/test/java/cn/bugstack/test/infrastructure/dao/GroupBuyActivityDaoTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-app/src/test/java/cn/bugstack/test/infrastructure/dao/GroupBuyDiscountDaoTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/ICrowdTagsDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/ICrowdTagsDetailDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/ICrowdTagsJobDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/IGroupBuyActivityDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/IGroupBuyDiscountDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/IGroupBuyOrderDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/IGroupBuyOrderListDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/INotifyTaskDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/ISCSkuActivityDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/ISkuDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/CrowdTags.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/CrowdTagsDetail.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/CrowdTagsJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/GroupBuyActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/GroupBuyDiscount.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/GroupBuyOrder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/GroupBuyOrderList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/NotifyTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/SCSkuActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/Sku.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/po/base/Page.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-jiashucao-app/src/main/resources/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-app/src/main/resources/application-dev.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-jiashucao-app/src/main/resources/mybatis/mapper/frame_case_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-jiashucao-app/src/main/resources/mybatis/mapper/frame_case_mapper.xml.bak" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "jiashucao"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:jiashucao/group-buy-market-jiashucao.git",
+    "accountId": "809280cc-2364-4439-916a-49db0b680aee"
+  }
+}]]></component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider"><![CDATA[{
+  "isMigrated": true
+}]]></component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="/opt/homebrew/opt/maven/libexec" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="temurin-11" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MrNcZ7dPUNf5xUrRqFaWhlww0z" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Database Script.2-2-group_buy_market.sql.executor": "Run",
+    "Docker.dev-ops/docker-compose-environment-aliyun.yml: Compose Deployment.executor": "Run",
+    "JUnit.GroupBuyActivityDaoTest.test_queryGroupBuyActivityList.executor": "Run",
+    "JUnit.GroupBuyDiscountDaoTest.test_queryGroupBuyDiscountList.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "261201-jiashucao-init-project",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/jiashucao/code/group-buy-market-jiashucao/group-buy-market-jiashucao-app/src/main/resources/mybatis/mapper",
+    "settings.editor.selected.configurable": "reference.projectsettings.compiler.javacompiler",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ],
+    "RunConfigurationTargetLRU": [
+      "3bbe7986-d2bc-4aa3-89de-1c0782997a34"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/group-buy-market-jiashucao-app/src/main/resources/mybatis/mapper" />
+      <recent name="$PROJECT_DIR$/group-buy-market-jiashucao-infrastructure/src/main/java/cn/bugstack/infrastructure" />
+      <recent name="$PROJECT_DIR$/docs/dev-ops/mysql/sql" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.GroupBuyDiscountDaoTest.test_queryGroupBuyDiscountList">
+    <configuration name="2-2-group_buy_market.sql" type="DatabaseScript" editBeforeRun="true" temporary="true" nameIsGenerated="true">
+      <script-file value="$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-2-group_buy_market.sql" />
+      <script-mode>FILE</script-mode>
+      <data-source id="3bbe7986-d2bc-4aa3-89de-1c0782997a34" />
+      <method v="2" />
+    </configuration>
+    <configuration name="GroupBuyActivityDaoTest.test_queryGroupBuyActivityList" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="group-buy-market-jiashucao-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bugstack.test.infrastructure.dao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bugstack.test.infrastructure.dao" />
+      <option name="MAIN_CLASS_NAME" value="cn.bugstack.test.infrastructure.dao.GroupBuyActivityDaoTest" />
+      <option name="METHOD_NAME" value="test_queryGroupBuyActivityList" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GroupBuyDiscountDaoTest.test_queryGroupBuyDiscountList" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="group-buy-market-jiashucao-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bugstack.test.infrastructure.dao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bugstack.test.infrastructure.dao" />
+      <option name="MAIN_CLASS_NAME" value="cn.bugstack.test.infrastructure.dao.GroupBuyDiscountDaoTest" />
+      <option name="METHOD_NAME" value="test_queryGroupBuyDiscountList" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="group-buy-market-jiashucao-app" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.bugstack.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
+      <deployment type="docker-compose.yml" />
+      <method v="2" />
+    </configuration>
+    <configuration name="dev-ops/docker-compose-environment-aliyun.yml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+      <deployment type="docker-compose.yml">
+        <settings>
+          <option name="sourceFilePath" value="docs/dev-ops/docker-compose-environment-aliyun.yml" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.GroupBuyDiscountDaoTest.test_queryGroupBuyDiscountList" />
+        <item itemvalue="JUnit.GroupBuyActivityDaoTest.test_queryGroupBuyActivityList" />
+        <item itemvalue="Database Script.2-2-group_buy_market.sql" />
+        <item itemvalue="Docker.dev-ops/docker-compose-environment-aliyun.yml: Compose Deployment" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="93204cc6-211e-40ed-86cb-f90edec66961" name="Changes" comment="" />
+      <created>1796104807356</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796104807356</updated>
+      <workItem from="1796104808611" duration="5781000" />
+    </task>
+    <task id="LOCAL-00001" summary="feat: init project">
+      <option name="closed" value="true" />
+      <created>1796105483209</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796105483210</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: init project" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: init project" />
+  </component>
+</project>
