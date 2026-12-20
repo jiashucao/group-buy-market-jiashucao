@@ -1,0 +1,63 @@
+package cn.bugstack.domain.activity.service.trial.node;
+
+import cn.bugstack.domain.activity.model.entity.MarketProductEntity;
+import cn.bugstack.domain.activity.model.entity.TrialBalanceEntity;
+import cn.bugstack.domain.activity.model.valobj.GroupBuyActivityDiscountVO;
+import cn.bugstack.domain.activity.model.valobj.SkuVO;
+import cn.bugstack.domain.activity.service.trial.AbstractGroupBuyMarketSupport;
+import cn.bugstack.domain.activity.service.trial.fatory.DefaultActivityStrategyFactory;
+import cn.bugstack.domain.activity.service.trial.thread.QueryGroupBuyActivityDiscountVOThreadTask;
+import cn.bugstack.domain.activity.service.trial.thread.QuerySkuVOFromDBThreadTask;
+import cn.bugstack.types.design.framework.tree.StrategyHandler;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.stereotype.Service;
+
+import javax.annotation.Resource;
+import java.util.concurrent.*;
+
+/**
+ * File Name   : null.java
+ * Project Name: group-buy-market-jiashucao
+ * Created Time: 2026-12-02 11:48:43
+ * Author      : Jiashu Cao
+ * Description : TODO
+ */
+@Service
+@Slf4j
+public class MarketNode extends AbstractGroupBuyMarketSupport
+        <MarketProductEntity, DefaultActivityStrategyFactory.DynamicContext, TrialBalanceEntity> {
+
+    @Resource
+    private ThreadPoolExecutor threadPoolExecutor;
+
+
+    @Resource
+    private EndNode endNode;
+
+
+    @Override
+    protected void mutiThread(MarketProductEntity requestParameter, DefaultActivityStrategyFactory.DynamicContext dynamicContext) throws ExecutionException, InterruptedException, TimeoutException {
+        QueryGroupBuyActivityDiscountVOThreadTask queryGroupBuyActivityDiscountVOThreadTask = new QueryGroupBuyActivityDiscountVOThreadTask(requestParameter.getSource(), requestParameter.getChannel(), repository);
+        FutureTask<GroupBuyActivityDiscountVO> groupBuyActivityDiscountVOFutureTask = new FutureTask<>(queryGroupBuyActivityDiscountVOThreadTask);
+        threadPoolExecutor.execute(groupBuyActivityDiscountVOFutureTask);
+
+        QuerySkuVOFromDBThreadTask querySkuVOFromDBThreadTask = new QuerySkuVOFromDBThreadTask(requestParameter.getGoodsId(), repository);
+        FutureTask<SkuVO> skuVOFutureTask = new FutureTask<>(querySkuVOFromDBThreadTask);
+        threadPoolExecutor.execute(skuVOFutureTask);
+
+        dynamicContext.setGroupBuyActivityDiscountVO(groupBuyActivityDiscountVOFutureTask.get(timeout, TimeUnit.MINUTES));
+        dynamicContext.setSkuVO(skuVOFutureTask.get(timeout,TimeUnit.MINUTES));
+
+
+    }
+
+    @Override
+    protected TrialBalanceEntity doApply(MarketProductEntity requestParameter, DefaultActivityStrategyFactory.DynamicContext dynamicContext) throws Exception {
+        return router(requestParameter,dynamicContext);
+    }
+
+    @Override
+    public StrategyHandler<MarketProductEntity, DefaultActivityStrategyFactory.DynamicContext, TrialBalanceEntity> get(MarketProductEntity requestParameter, DefaultActivityStrategyFactory.DynamicContext dynamicContext) {
+        return endNode;
+    }
+}
