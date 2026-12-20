@@ -12,6 +12,8 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.springframework.stereotype.Service;
 
+import java.math.BigDecimal;
+
 /**
  * File Name   : null.java
  * Project Name: group-buy-market-jiashucao
@@ -42,5 +44,6 @@ public class DefaultActivityStrategyFactory {
     public static class DynamicContext{
         private GroupBuyActivityDiscountVO groupBuyActivityDiscountVO;
         private SkuVO skuVO;
+        private BigDecimal deduction;
     }
 }
