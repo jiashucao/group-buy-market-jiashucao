@@ -49,6 +49,10 @@ public class GroupBuyActivity {
     /** 更新时间 */
     private Date updateTime;
 
+    private String channel;
+
+    private String source;
+
     public static String cacheRedisKey(Long activityId) {
         return "group_buy_market_cn.bugstack.infrastructure.dao.po.GroupBuyActivity_" + activityId;
     }
