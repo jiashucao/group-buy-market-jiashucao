@@ -39,8 +39,8 @@ public class EndNode extends AbstractGroupBuyMarketSupport
                 .targetCount(groupBuyActivityDiscountVO.getTarget())
                 .startTime(groupBuyActivityDiscountVO.getStartTime())
                 .endTime(groupBuyActivityDiscountVO.getEndTime())
-                .isEnable(false)
-                .isVisible(false)
+                .isEnable(dynamicContext.isEnable())
+                .isVisible(dynamicContext.isVisible())
                 .build();
 
 

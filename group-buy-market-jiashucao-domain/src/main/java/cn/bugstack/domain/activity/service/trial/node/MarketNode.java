@@ -45,7 +45,7 @@ public class MarketNode extends AbstractGroupBuyMarketSupport
 
 
     @Resource
-    private EndNode endNode;
+    private TagNode tagNode;
 
 
     @Override
@@ -106,6 +106,6 @@ public class MarketNode extends AbstractGroupBuyMarketSupport
             return errorNode;
         }
 
-        return endNode;
+        return tagNode;
     }
 }

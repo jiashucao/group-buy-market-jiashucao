@@ -34,7 +34,7 @@ public class IIndexGroupBuyMarketServiceTest {
     public void test() throws Exception {
 
         MarketProductEntity marketProductEntity = new MarketProductEntity();
-        marketProductEntity.setUserId("xiaofuge");
+        marketProductEntity.setUserId("gudebai");
         marketProductEntity.setSource("s01");
         marketProductEntity.setChannel("c01");
         marketProductEntity.setGoodsId("9890001");

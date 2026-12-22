@@ -35,3 +35,69 @@
 26-12-22.14:46:15.735 [main            ] INFO  ErrorNode              - 商品无拼团营销配置 9890002
 26-12-22.14:46:15.862 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
 26-12-22.14:46:15.887 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.16:41:03.678 [main            ] INFO  ITagServiceTest        - Starting ITagServiceTest using Java 1.8.0_492 on JiashuCaodeMacBook-Pro.local with PID 22860 (started by jiashucao in /Users/jiashucao/code/group-buy-market-jiashucao/group-buy-market-jiashucao-app)
+26-12-22.16:41:03.679 [main            ] INFO  ITagServiceTest        - The following 1 profile is active: "dev"
+26-12-22.16:41:04.718 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.16:41:04.720 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.16:41:04.762 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 32 ms. Found 0 Redis repository interfaces.
+26-12-22.16:41:06.545 [main            ] INFO  Version                - Redisson 3.26.0
+26-12-22.16:41:06.600 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+26-12-22.16:41:06.817 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.16:41:06.859 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.16:41:09.182 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.16:41:09.260 [main            ] INFO  ITagServiceTest        - Started ITagServiceTest in 6.049 seconds (JVM running for 7.11)
+26-12-22.16:41:09.509 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.16:41:09.812 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.16:41:10.145 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.16:41:10.192 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.16:41:18.748 [main            ] INFO  ITagServiceTest        - Starting ITagServiceTest using Java 1.8.0_492 on JiashuCaodeMacBook-Pro.local with PID 22927 (started by jiashucao in /Users/jiashucao/code/group-buy-market-jiashucao/group-buy-market-jiashucao-app)
+26-12-22.16:41:18.749 [main            ] INFO  ITagServiceTest        - The following 1 profile is active: "dev"
+26-12-22.16:41:19.821 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.16:41:19.824 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.16:41:19.864 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 30 ms. Found 0 Redis repository interfaces.
+26-12-22.16:41:21.484 [main            ] INFO  Version                - Redisson 3.26.0
+26-12-22.16:41:21.513 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+26-12-22.16:41:21.714 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.16:41:21.774 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.16:41:24.137 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.16:41:24.228 [main            ] INFO  ITagServiceTest        - Started ITagServiceTest in 5.945 seconds (JVM running for 7.014)
+26-12-22.16:41:24.456 [main            ] INFO  ITagServiceTest        - jiashucao 存在，预期结果为 true，测试结果:true
+26-12-22.16:41:24.461 [main            ] INFO  ITagServiceTest        - gudebai 不存在，预期结果为 false，测试结果:false
+26-12-22.16:43:58.014 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Starting IIndexGroupBuyMarketServiceTest using Java 1.8.0_492 on JiashuCaodeMacBook-Pro.local with PID 23614 (started by jiashucao in /Users/jiashucao/code/group-buy-market-jiashucao/group-buy-market-jiashucao-app)
+26-12-22.16:43:58.016 [main            ] INFO  IIndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+26-12-22.16:43:58.998 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.16:43:59.000 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.16:43:59.035 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 25 ms. Found 0 Redis repository interfaces.
+26-12-22.16:44:00.708 [main            ] INFO  Version                - Redisson 3.26.0
+26-12-22.16:44:00.745 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+26-12-22.16:44:00.979 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.16:44:01.019 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.16:44:03.166 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.16:44:03.264 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Started IIndexGroupBuyMarketServiceTest in 5.723 seconds (JVM running for 6.683)
+26-12-22.16:44:03.532 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:jiashucao requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"jiashucao"}
+26-12-22.16:44:03.599 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.16:44:03.894 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.16:44:03.987 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:jiashucao requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"jiashucao"}
+26-12-22.16:44:04.030 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"jiashucao"}
+26-12-22.16:44:04.050 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":90.00,"endTime":1733537980000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":true,"isVisible":true,"originalPrice":100.00,"startTime":1733537980000,"targetCount":1}
+26-12-22.16:44:04.152 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.16:44:04.197 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.16:44:30.412 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Starting IIndexGroupBuyMarketServiceTest using Java 1.8.0_492 on JiashuCaodeMacBook-Pro.local with PID 23747 (started by jiashucao in /Users/jiashucao/code/group-buy-market-jiashucao/group-buy-market-jiashucao-app)
+26-12-22.16:44:30.413 [main            ] INFO  IIndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+26-12-22.16:44:31.453 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.16:44:31.455 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.16:44:31.493 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 0 Redis repository interfaces.
+26-12-22.16:44:33.090 [main            ] INFO  Version                - Redisson 3.26.0
+26-12-22.16:44:33.118 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+26-12-22.16:44:33.331 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.16:44:33.370 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.16:44:35.602 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.16:44:35.680 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Started IIndexGroupBuyMarketServiceTest in 5.72 seconds (JVM running for 6.73)
+26-12-22.16:44:35.930 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:gudebai requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"gudebai"}
+26-12-22.16:44:35.989 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.16:44:36.303 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.16:44:36.383 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:gudebai requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"gudebai"}
+26-12-22.16:44:36.426 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"gudebai"}
+26-12-22.16:44:36.454 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":90.00,"endTime":1733537980000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":false,"isVisible":false,"originalPrice":100.00,"startTime":1733537980000,"targetCount":1}
+26-12-22.16:44:36.532 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.16:44:36.570 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
