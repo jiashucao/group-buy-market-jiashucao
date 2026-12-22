@@ -40,6 +40,9 @@ public class MarketNode extends AbstractGroupBuyMarketSupport
     @Resource
     private Map<String, IDiscountCalculateService> discountCalculateServiceMap;
 
+    @Resource
+    private ErrorNode errorNode;
+
 
     @Resource
     private EndNode endNode;
@@ -47,7 +50,8 @@ public class MarketNode extends AbstractGroupBuyMarketSupport
 
     @Override
     protected void mutiThread(MarketProductEntity requestParameter, DefaultActivityStrategyFactory.DynamicContext dynamicContext) throws ExecutionException, InterruptedException, TimeoutException {
-        QueryGroupBuyActivityDiscountVOThreadTask queryGroupBuyActivityDiscountVOThreadTask = new QueryGroupBuyActivityDiscountVOThreadTask(requestParameter.getSource(), requestParameter.getChannel(), repository);
+        QueryGroupBuyActivityDiscountVOThreadTask queryGroupBuyActivityDiscountVOThreadTask = new QueryGroupBuyActivityDiscountVOThreadTask(requestParameter.getSource(),
+                requestParameter.getChannel(), requestParameter.getGoodsId(),repository);
         FutureTask<GroupBuyActivityDiscountVO> groupBuyActivityDiscountVOFutureTask = new FutureTask<>(queryGroupBuyActivityDiscountVOThreadTask);
         threadPoolExecutor.execute(groupBuyActivityDiscountVOFutureTask);
 
@@ -67,9 +71,19 @@ public class MarketNode extends AbstractGroupBuyMarketSupport
 
 
         GroupBuyActivityDiscountVO groupBuyActivityDiscountVO = dynamicContext.getGroupBuyActivityDiscountVO();
+        if (null == groupBuyActivityDiscountVO) {
+            return router(requestParameter, dynamicContext);
+        }
+
+
         GroupBuyActivityDiscountVO.GroupBuyDiscount groupBuyDiscount = groupBuyActivityDiscountVO.getGroupBuyDiscount();
 
         SkuVO skuVO = dynamicContext.getSkuVO();
+        if (null == groupBuyDiscount || null == skuVO) {
+            return router(requestParameter, dynamicContext);
+        }
+
+
         IDiscountCalculateService discountCalculateService = discountCalculateServiceMap.get(groupBuyDiscount.getMarketPlan());
 
         if(null == discountCalculateService){
@@ -86,6 +100,12 @@ public class MarketNode extends AbstractGroupBuyMarketSupport
 
     @Override
     public StrategyHandler<MarketProductEntity, DefaultActivityStrategyFactory.DynamicContext, TrialBalanceEntity> get(MarketProductEntity requestParameter, DefaultActivityStrategyFactory.DynamicContext dynamicContext) {
+        if (null == dynamicContext.getGroupBuyActivityDiscountVO()
+                || null == dynamicContext.getSkuVO()
+                || null == dynamicContext.getDeduction()) {
+            return errorNode;
+        }
+
         return endNode;
     }
 }

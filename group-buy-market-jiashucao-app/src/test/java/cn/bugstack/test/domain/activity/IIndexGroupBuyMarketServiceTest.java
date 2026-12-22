@@ -44,4 +44,16 @@ public class IIndexGroupBuyMarketServiceTest {
         log.info("返回结果:{}", JSON.toJSONString(trialBalanceEntity));
 
     }
+
+
+    @Test
+    public void test_indexMarketTrial_error() throws Exception {
+        MarketProductEntity request = new MarketProductEntity();
+        request.setUserId("xiaofuge");
+        request.setSource("s01");
+        request.setChannel("c01");
+        request.setGoodsId("9890002");
+
+        indexGroupBuyMarketService.indexMarketTrial(request);
+    }
 }
