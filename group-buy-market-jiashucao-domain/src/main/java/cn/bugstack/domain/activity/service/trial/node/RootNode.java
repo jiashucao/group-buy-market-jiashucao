@@ -28,7 +28,7 @@ public class RootNode  extends AbstractGroupBuyMarketSupport
 
 
     @Resource
-    private SwitchRoot switchRoot;
+    private SwitchNode switchRoot;
 
 
 
